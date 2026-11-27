@@ -55,4 +55,4 @@ Contributing to projects I actually use — recently: [kana-dojo](https://github
 ### 📫 Reach me
 
 - **Portfolio:** https://mursalhayat.vercel.app
-- **X:** [@MursalHayat](https://x.com/MursalHayat)
+- **X:** [@mursal_hayat10](https://x.com/mursal_hayat10)
