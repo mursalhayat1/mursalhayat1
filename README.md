@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://mursalhayat.vercel.app"><img src="https://img.shields.io/badge/Portfolio-mursalhayat.vercel.app-black?style=flat-square&logo=vercel" alt="Portfolio"></a>
-  <a href="https://x.com/MursalHayat"><img src="https://img.shields.io/badge/X-%40MursalHayat-black?style=flat-square&logo=x" alt="X"></a>
+  <a href="https://x.com/mursal_hayat10"><img src="https://img.shields.io/badge/X-%40MursalHayat-black?style=flat-square&logo=x" alt="X"></a>
 </p>
 
 ---
