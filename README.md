@@ -12,16 +12,6 @@
 
 ---
 
-### 🚀 What I'm building
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**WatchBox**](https://github.com/mursalhayat1/Watchbox) | Personal movie & TV tracking platform — discover, track and organize your library in one place | TypeScript, React, Vite, Supabase |
-| [**Aveniq**](https://github.com/mursalhayat1/Aveniq) | Cloud-to-SSD virtual storage & intelligent game streaming for Windows — rclone + WinFsp virtual drive with predictive caching | C#, .NET 10, WPF, rclone, WinFsp |
-| [**Portfolio**](https://github.com/mursalhayat1/Portfolio) | Editorial, motion-rich WebGL split-face shader experience | Vite, GSAP, Lenis, OGL |
-| [**CU-Portfolio**](https://github.com/mursalhayat1/CU-Portfolio) | Developer portfolio with editorial typography & GSAP micro-interactions | React 18, TypeScript, Tailwind, GSAP |
-| [**EverSwap**](https://github.com/mursalhayat1/Everswap) | DeFi landing site with immersive Three.js/WebGL 3D scenes | Astro, Three.js, GLSL |
-
 ### 🤝 Open source
 
 Contributing to projects I actually use — recently: [kana-dojo](https://github.com/lingdojo/kana-dojo), [compresso](https://github.com/iziuqo/compresso), [siftwise](https://github.com/PramodBasavarajMenasi/siftwise), [harper](https://github.com/chdbandit/harper).
