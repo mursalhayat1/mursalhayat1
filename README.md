@@ -28,6 +28,8 @@ Contributing to projects I actually use — recently: [kana-dojo](https://github
 
 [![Achievement: Pull Shark](https://img.shields.io/badge/GitHub_Achievement-Pull_Shark-3fb950?style=flat-square&logo=github&logoColor=white)](https://github.com/mursalhayat1?tab=achievements)
 
+[![Mergemark certificate for @mursalhayat1: 453/1000, Regular](https://mergemark-nu.vercel.app/api/badge?id=MM-8320-58M1-0MJG&style=card&theme=dark)](https://mergemark-nu.vercel.app/c/MM-8320-58M1-0MJG)
+
 ### 🛠 Tech I work with
 
 <p>
